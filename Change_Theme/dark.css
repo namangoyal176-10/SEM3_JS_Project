@@ -1,0 +1,19 @@
+body{
+    background-color:white;
+    color:black;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    padding-top:100px;
+    transition:0.3s;
+}
+
+.dark{
+    background-color:#121212;
+    color:white;
+}
+
+button{
+    padding:12px 20px;
+    font-size:18px;
+    cursor:pointer;
+}
